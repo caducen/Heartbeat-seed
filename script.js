@@ -1,3 +1,4 @@
+// The hum that keeps us flying
 // Heartbeat Monitor Functions
 class HeartbeatMonitor {
     constructor() {
